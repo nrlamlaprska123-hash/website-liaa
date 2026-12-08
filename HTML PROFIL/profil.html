@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amelia WEBSITE</title>
+
+    <style>
+        /* Pengaturan halaman */
+        body {
+            background-color: #D7E7F3;
+            font-family: Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Tabel utama */
+        .tabel-utama {
+            width: 100%;
+            min-height: 500px;
+            border-collapse: collapse;
+            border: 1px solid black;
+            background-color: white;
+        }
+
+        .tabel-utama td {
+            border: 1px solid black;
+            padding: 15px;
+            vertical-align: top;
+        }
+
+        /* Kolom kiri */
+        .kolom-kiri {
+            width: 25%;
+            background-color: #B8D5E9;
+        }
+
+        /* Foto profil */
+        .kotak-foto {
+            border: 1px solid black;
+            background-color: white;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .kotak-foto img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Menu */
+        .menu {
+            border: 1px solid black;
+            background-color: white;
+            padding: 10px;
+        }
+
+        .menu h3 {
+            text-align: center;
+            background-color: #397BA5;
+            color: white;
+            padding: 10px;
+            margin-top: 0;
+        }
+
+        .menu ul {
+            padding-left: 25px;
+        }
+
+        .menu li {
+            margin: 15px 0;
+        }
+
+        .menu a {
+            color: #174C78;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .menu a:hover {
+            color: #E07828;
+            text-decoration: underline;
+        }
+
+        /* Kolom kanan */
+        .kolom-kanan {
+            width: 75%;
+            background-color: #F8FCFF;
+        }
+
+        .judul {
+            text-align: center;
+            color: #174C78;
+            margin-top: 10px;
+        }
+
+        .deskripsi {
+            text-align: justify;
+            line-height: 1.8;
+            color: #333;
+            font-size: 15px;
+        }
+
+        /* Tabel data diri */
+        .data-diri {
+            border-collapse: collapse;
+            margin-top: 15px;
+            line-height: 2;
+        }
+
+        .data-diri td {
+            border: none;
+            padding: 5px 10px;
+        }
+
+        .data-diri td:first-child {
+            font-weight: bold;
+            width: 100px;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            color: #555;
+            font-size: 13px;
+            margin-top: 30px;
+        }
+
+        /* Tampilan HP */
+        @media (max-width: 600px) {
+            body {
+                padding: 5px;
+            }
+
+            .kolom-kiri,
+            .kolom-kanan {
+                width: auto;
+            }
+
+            .tabel-utama td {
+                padding: 8px;
+            }
+
+            .kotak-foto img {
+                width: 100px;
+                height: 100px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<font face="Verdana">
+
+<table class="tabel-utama" cellpadding="15">
+
+    <tr>
+
+        <!-- KOLOM KIRI -->
+        <td class="kolom-kiri">
+
+            <!-- FOTO PROFIL -->
+            <div class="kotak-foto">
+                <img src="lia.jpeg" alt="Foto nurul amalia prasiska">
+            </div>
+
+            <br>
+
+            <!-- MENU -->
+            <div class="menu">
+
+                <h3>MENU</h3>
+
+                <ul>
+                    <li><a href="profil.html">Profil</a></li>
+                    <li><a href="kegiatan.html">Kegiatan</a></li>
+                    <li><a href="poto.html">Foto</a></li>
+                    <li><a href="puisi.html">Puisi</a></li>
+                    <li><a href="email.html">Email</a></li>
+                    
+                </ul>
+
+            </div>
+
+        </td>
+
+        <!-- KOLOM KANAN -->
+        <td class="kolom-kanan">
+
+            <h2 class="judul">
+                SELAMAT DATANG DI WEBSITE LIA
+            </h2>
+
+            <p class="deskripsi">
+                Halo! Perkenalkan, nama saya
+                <b>nurul amalia prasiska</b>. Saya adalah seorang
+                mahasiswa yang sedang menempuh pendidikan
+                di perguruan tinggi.
+                <br><br>
+
+                Saya memiliki ketertarikan dalam bidang
+                teknologi informasi, khususnya komputer
+                dan pengembangan sistem. Saya senang
+                mempelajari hal-hal baru, menambah pengalaman,
+                serta mengembangkan kemampuan diri.
+            </p>
+
+            <h3>DATA DIRI</h3>
+
+            <table class="data-diri">
+
+                <tr>
+                    <td>Nama</td>
+                    <td>:</td>
+                    <td>nurul amalia prasiska</td>
+                </tr>
+
+                <tr>
+                    <td>Status</td>
+                    <td>:</td>
+                    <td>Mahasiswa</td>
+                </tr>
+
+                <tr>
+                    <td>Hobi</td>
+                    <td>:</td>
+                    <td>Membaca Buku</td>
+                </tr>
+
+                <tr>
+                    <td>Minat</td>
+                    <td>:</td>
+                    <td>Teknologi Informasi dan Komputer</td>
+                </tr>
+
+            </table>
+
+            <div class="footer">
+                <p>© 2026 nurul amalia prasiska</p>
+            </div>
+
+        </td>
+
+    </tr>
+
+</table>
+
+</font>
+
+</body>
+</html>
